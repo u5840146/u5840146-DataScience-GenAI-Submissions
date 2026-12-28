@@ -20,9 +20,9 @@ This repository contains all assignment notebooks, data analysis, and code devel
     - [Assignment 5.1:Logistic Regression in PyTorch](./Assignment_5/Copia_de_6_01_logistic_regression_in_pytorch.ipynb)
     - [Assignment 5.2:Dense Neural Network (with PyTorch)](./Assignment_5/Copia_de_6_02_DNN_101.ipynb)
     - [Assignment 5.3:ML in Practice](./Assignment_5/Copia_de_6_03_ML_in_practice.ipynb)
-  - [Assignment 6](./Assignment_6)
-    - [Assignment 6.1:Convolutional Neural Networks](./Assignment_6/Copia_de_7_01_convolutional_neural_networks.ipynb)
-    - [Assignment 6.3:Machine Learning Modelling – Loan Data](./Assignment_6/7_02_Machine_Learning_Modelling_Student.ipynb)
+- [Assignment 6](./Assignment_6)
+  - [Assignment 6.1:Convolutional Neural Networks](./Assignment_6/Copia_de_7_01_convolutional_neural_networks.ipynb)
+  - [Assignment 6.3:Machine Learning Modelling – Loan Data](./Assignment_6/7_02_Machine_Learning_Modelling_Student.ipynb)
   
 ## License
 This work is released under the MIT License.
